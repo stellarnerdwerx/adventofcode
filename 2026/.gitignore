@@ -1,0 +1,3 @@
+/target
+# AoC asks people not to publish puzzle inputs
+/inputs/*.txt
