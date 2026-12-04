@@ -1,0 +1,3 @@
+# AoC asks people not to publish puzzle inputs
+*.txt
+*.xlsx
